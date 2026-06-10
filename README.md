@@ -109,5 +109,12 @@ Focus: Final project integration.
 Document daily logs, architectural changes, and key takeaways inside the `learnings.md` file.
 
 * **Current Status:** 🟢 Week 1 Setup
-* **Completed Days:** 0 / 30
-* **Next Milestone:** Day 1 Environment Setup
+* **Completed Days:** 1 / 30
+
+## Progress
+
+| Day | Date | Topic | Status | Key Output |
+|-----|------|-------|--------|------------|
+| 01 | 2025-06-08 | Environment Setup | ✅ | Gemini + Groq responding, venv configured |
+
+
