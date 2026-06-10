@@ -115,6 +115,7 @@ Document daily logs, architectural changes, and key takeaways inside the `learni
 
 | Day | Date | Topic | Status | Key Output |
 |-----|------|-------|--------|------------|
-| 01 | 2025-06-08 | Environment Setup | ✅ | Gemini + Groq responding, venv configured |
+| 01 | 2026-06-08 | Environment Setup | ✅ | Gemini + Groq responding, venv configured |
+| 02 | 2026-06-09 | Prompt Engineering| ✅ | 3 technics compared & learning documented |
 
 
